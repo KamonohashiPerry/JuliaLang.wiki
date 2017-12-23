@@ -5,6 +5,7 @@
 PATH="/Applications/Julia-0.6.app/Contents/Resources/julia/bin/:${PATH}"  
 export PATH
 
-# Ijuliaパッケージのインストール
-Pkg.add("Ijulia")
+# IJuliaパッケージのインストール
+Pkg.add("IJulia")
+
 

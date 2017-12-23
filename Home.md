@@ -8,4 +8,6 @@ export PATH
 # IJuliaパッケージのインストール
 Pkg.add("IJulia")
 
+結構時間がかかる。
+
 

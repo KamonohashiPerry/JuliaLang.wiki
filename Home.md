@@ -13,3 +13,4 @@ Pkg.add("IJulia")
 # Pythonライブラリのインストール（この例ではscipyを入れたいケース）
 using PyCall
 pyimport_conda("scipy", "scipy")
+[https://qiita.com/kjunichi/items/999a38def1d6b6d6255a](https://qiita.com/kjunichi/items/999a38def1d6b6d6255a)

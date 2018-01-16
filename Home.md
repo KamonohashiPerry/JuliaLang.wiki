@@ -10,4 +10,6 @@ Pkg.add("IJulia")
 
 結構時間がかかる。
 
-
+# Pythonライブラリのインストール（この例ではscipyを入れたいケース）
+using PyCall
+pyimport_conda("scipy", "scipy")
